@@ -1,0 +1,240 @@
+.top-nav-row {
+  margin-block-end: 1rem;
+}
+
+.back-link {
+  text-decoration: none;
+  font-weight: 600;
+  color: var(--primary-color);
+}
+
+.back-link:hover {
+  text-decoration: underline;
+}
+
+.state-message {
+  padding: 2rem 0;
+  color: var(--muted-color);
+}
+
+.details-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.55fr) minmax(290px, 1fr);
+  gap: 1.75rem;
+  align-items: start;
+}
+
+.image-card {
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  border: 1px solid var(--border-color);
+  box-shadow: var(--shadow-sm);
+  aspect-ratio: 16 / 10;
+  background-color: var(--accent-color);
+}
+
+.listing-photo {
+  inline-size: 100%;
+  block-size: 100%;
+  object-fit: cover;
+}
+
+.listing-description,
+.listing-features,
+.apply-card {
+  background-color: var(--surface-color);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  padding: 1.4rem;
+  box-shadow: var(--shadow-sm);
+}
+
+.listing-description,
+.listing-features {
+  margin-block-start: 1.25rem;
+}
+
+.heading-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+.listing-heading {
+  margin: 0 0 0.35rem;
+  font-size: clamp(1.5rem, 2.8vw, 2.1rem);
+  line-height: 1.18;
+  color: var(--text-color);
+}
+
+.listing-location {
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  color: var(--muted-color);
+  font-size: 1.05rem;
+}
+
+.rent-tag {
+  background-color: var(--accent-color);
+  color: #36337e;
+  border-radius: var(--radius-md);
+  padding: 0.55rem 0.9rem;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+
+.rent-amount {
+  font-size: 1.35rem;
+  font-weight: 700;
+  line-height: 1.15;
+}
+
+.rent-unit {
+  font-size: 0.78rem;
+}
+
+.description-text {
+  margin: 1rem 0 0;
+  color: var(--text-color);
+  line-height: 1.65;
+}
+
+.owner-actions {
+  margin-block-start: 1.25rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+}
+
+.confirm-box {
+  margin-block-start: 1rem;
+  padding: 1rem;
+  border: 1px solid #f0b8b5;
+  background-color: var(--danger-bg);
+  border-radius: var(--radius-sm);
+}
+
+.confirm-box p {
+  margin: 0 0 0.75rem;
+  color: var(--danger-color);
+}
+
+.confirm-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.listing-features h2,
+.apply-card h2 {
+  margin: 0 0 0.9rem;
+  font-size: 1.25rem;
+  color: var(--primary-color);
+}
+
+.feature-grid {
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 0.85rem;
+}
+
+.feature-grid div {
+  padding: 0.75rem 0.9rem;
+  border-radius: var(--radius-sm);
+  background-color: var(--bg-color);
+  border: 1px solid #e6e7f2;
+}
+
+.feature-grid dt {
+  font-size: 0.78rem;
+  color: var(--muted-color);
+  margin-block-end: 0.2rem;
+}
+
+.feature-grid dd {
+  margin: 0;
+  font-size: 1.1rem;
+  font-weight: 700;
+}
+
+.apply-card {
+  position: sticky;
+  inset-block-start: 5rem;
+}
+
+.apply-subtitle {
+  margin: -0.4rem 0 1.2rem;
+  font-size: 0.9rem;
+  color: var(--muted-color);
+}
+
+.inline-link {
+  display: inline-block;
+  margin-inline-start: 0.35rem;
+  font-weight: 700;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.28rem;
+  margin-block-end: 1.1rem;
+}
+
+.field label {
+  font-size: 0.88rem;
+  font-weight: 600;
+}
+
+.hint {
+  font-size: 0.8rem;
+  color: var(--muted-color);
+}
+
+.field input {
+  min-height: 46px;
+  padding: 0.65rem 0.85rem;
+  border: 1px solid var(--input-border);
+  border-radius: var(--radius-sm);
+  font-size: max(1rem, 1em);
+  color: var(--text-color);
+  background-color: var(--surface-color);
+}
+
+.field input[aria-invalid='true'],
+.field input:user-invalid {
+  border-color: var(--danger-color);
+  background-color: #fff5f5;
+}
+
+.field input:user-valid {
+  border-color: var(--success-color);
+}
+
+.error-msg {
+  font-size: 0.84rem;
+  color: var(--danger-color);
+  font-weight: 500;
+}
+
+.submit-btn {
+  inline-size: 100%;
+  margin-block-start: 0.25rem;
+}
+
+@media (max-width: 900px) {
+  .details-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .apply-card {
+    position: static;
+  }
+}
+

@@ -1,0 +1,62 @@
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand-link" [routerLink]="['/']" (click)="closeMenu()">
+      <img class="brand-logo" src="/logo.svg" alt="Homes" width="136" height="40" />
+    </a>
+
+    <nav class="site-nav" aria-label="Primary">
+      <button
+        type="button"
+        class="menu-toggle"
+        [attr.aria-expanded]="menuOpen()"
+        aria-controls="primary-nav-list"
+        (click)="toggleMenu()"
+      >
+        <span aria-hidden="true">{{ menuOpen() ? '✕' : '☰' }}</span>
+        <span>Menu</span>
+      </button>
+
+      <ul id="primary-nav-list" class="nav-list" [class.open]="menuOpen()">
+        <li>
+          <a
+            [routerLink]="['/']"
+            routerLinkActive="active-link"
+            [routerLinkActiveOptions]="{ exact: true }"
+            ariaCurrentWhenActive="page"
+            (click)="closeMenu()"
+          >
+            Listings
+          </a>
+        </li>
+        <li>
+          <a
+            [routerLink]="['/manage/new']"
+            routerLinkActive="active-link"
+            ariaCurrentWhenActive="page"
+            (click)="closeMenu()"
+          >
+            Add Listing
+          </a>
+        </li>
+        <li>
+          <a
+            [routerLink]="['/applications']"
+            routerLinkActive="active-link"
+            ariaCurrentWhenActive="page"
+            (click)="closeMenu()"
+          >
+            Applications
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main class="content">
+  <router-outlet />
+</main>
+
+<footer class="site-footer">
+  <p>Homes Rental App &middot; Angular Frontend connected to ASP.NET Core 8 &amp; Entity Framework Core</p>
+</footer>
